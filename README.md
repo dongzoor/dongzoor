@@ -23,9 +23,9 @@
 | 주정차 단속 플랫폼 | 외부 솔루션의 단속 기록을 받아 운영자가 조회·처리하는 플랫폼. 업무 API, 데이터 수신, CCTV 영상 연동 서버 | Spring Boot · MyBatis · MySQL · NestJS |
 | 관제 검색 API | C# 관제 프로그램의 웹 전환. PostgreSQL과 MariaDB를 한 코드베이스로 지원 | NestJS · Kysely |
 | 사내 문서 검색 챗봇 | 외부 LLM API를 쓸 수 없는 환경에서 사내 문서를 검색해 출처와 함께 답변 | NestJS · pgvector · Redis · vLLM |
-| 교통단속 센터 서버 | 단속 장비와 통신하는 센터 서버 | Go · PostgreSQL |
 | 교통단속 센터 서버 | 단속 장비가 TCP 2진 프로토콜로 보내는 위반 자료를 수집하는 서버와 업무 API | Go · PostgreSQL |
 | 스마트폴 관리 플랫폼 | 가로등·전광판·스피커 등 6종 장비 연동. 이벤트를 큐로 비동기 처리하고 실패 시 재시도 | NestJS · Prisma · Redis |
+| 차량 데이터 처리 파이프라인 | 실시간 차량 데이터 처리 구간 개선 | Node.js · MariaDB |
 
 업무 코드는 사내 저장소에 있어 공개하지 않습니다.
 
